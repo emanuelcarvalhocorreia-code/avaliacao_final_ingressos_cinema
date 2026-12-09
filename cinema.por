@@ -3,21 +3,31 @@ programa {
 
     inteiro precoInteira = 20
     inteiro limiteIngressos = 10
+
     inteiro opcaoMenu = -1
     inteiro quantidadePessoas = 0
     inteiro formaPagamento = 0
     inteiro valorIngresso = 0
 
-    escreva("\n OLA BEM VINDO, ESCOLHA O FILME QUE VOCE DESEJA ASSISTIR:\n")
-    escreva("1 - Vingadores era de ultron (14:00)\n")
-    escreva("2 - hallowen a noite do teeror (16:00)\n")
-    escreva("3 - homen aranha 2 (18:00)\n")
-    escreva("4 - Divertida Mente 2 (20:00)\n")
-    
+        escreva("\nESCOLHA O FILME:\n")
+        escreva("1  Vingadores era de ultron  (14:00)\n")
+        escreva("2 - Barbie (16:00)\n")
+        escreva("3 - hallowen a noite do teeror (18:00)\n")
+        escreva("4 - homen aranha 2  (20:00)\n")
+        escreva("5 - Deadpool (22:00)\n")
+        escreva("0 - Sair\n")
+        escreva("Digite sua opcao: ")
+        leia(opcaoMenu)
+
+        escolha (opcaoMenu)
+          {
+            caso 1: escreva("Voce escolheu: Vingadores era de ultron (14:00)\n") 
+            pare
+            caso 2: escreva("Voce escolheu: Barbie (16:00)\n") 
+              pare
 
 
-
-
+      }
 
   }
 }
