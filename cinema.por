@@ -3,7 +3,6 @@ programa {
 
     inteiro precoInteira = 20
     inteiro limiteIngressos = 10
-
     inteiro opcaoMenu = -1
     inteiro quantidadePessoas = 0
     inteiro formaPagamento = 0
@@ -34,10 +33,9 @@ programa {
             caso 0: escreva("Saindo...\n") 
              pare
             caso contrario: escreva("Opcao invalida!\n")
-
-
+             }
               se (opcaoMenu >= 1 e opcaoMenu <= 5)
-        {
+        
             escreva("Quantas pessoas vao ao cinema? (1 a ", limiteIngressos, "): ")
             leia(quantidadePessoas)
 
@@ -47,10 +45,8 @@ programa {
                 leia(quantidadePessoas)
 
 
-
-{
-  
-}
+              }
+           }
 
 
 
