@@ -25,9 +25,19 @@ programa {
             pare
             caso 2: escreva("Voce escolheu: Barbie (16:00)\n") 
               pare
+            caso 3: escreva("Voce escolheu: Oppenheimer (18:00)\n") 
+              pare
+            caso 4: escreva("Voce escolheu: Divertida Mente 2 (20:00)\n")
+             pare
+            caso 5: escreva("Voce escolheu: Deadpool (22:00)\n") 
+             pare
+            caso 0: escreva("Saindo...\n") 
+             pare
+            caso contrario: escreva("Opcao invalida!\n")
+        }
 
 
       }
 
   }
-}
+
