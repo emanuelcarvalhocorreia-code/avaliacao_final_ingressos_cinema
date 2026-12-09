@@ -8,7 +8,7 @@ programa {
     inteiro formaPagamento = 0
     inteiro valorIngresso = 0
 
-        escreva("\nESCOLHA O FILME:\n")
+        escreva("\n🍿 ESCOLHA O FILME: 🎥\n")
         escreva("1  Vingadores era de ultron  (14:00)\n")
         escreva("2 - Barbie (16:00)\n")
         escreva("3 - hallowen a noite do teeror (18:00)\n")
@@ -43,11 +43,23 @@ programa {
         
                 escreva("Invalido! Digite de 1 a ", limiteIngressos, ": ")
                 leia(quantidadePessoas)
+                      }
 
+                  escreva("\nFORMA DE PAGAMENTO:\n")
+                  escreva("1 - Dinheiro\n")
+                  escreva("2 - Cartao de Debito\n")
+                  escreva("3 - Cartao de Credito\n")
+                  escreva("4 - Pix\n")
+                  escreva("0 - Cancelar\n")
+                  escreva("Escolha: ")
+                  leia(formaPagamento)
+
+
+          
 
               }
            }
-
+         }
 
 
 
